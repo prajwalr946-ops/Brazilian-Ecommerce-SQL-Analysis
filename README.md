@@ -1,9 +1,17 @@
 # Brazilian E-commerce Business Analysis Using SQL
 
-## Project Overview
-This project analyses Brazilian e-commerce transactions using SQL to understand customer behaviour, order trends, sales performance, freight costs, delivery efficiency, and payment patterns.
+## Project Highlights
+- Analysed customer distribution across 27 Brazilian states and 4,119 cities.
+- Examined yearly order growth and monthly demand patterns.
+- Identified regional differences in order value and freight expenses.
+- Evaluated actual delivery duration against estimated delivery dates.
+- Analysed customer payment methods and installment preferences.
+- Developed business recommendations related to inventory planning, logistics coordination and customer experience.
 
-The objective is to convert raw business data into meaningful insights and recommendations that can support better business and operational decisions.
+## Dataset Information
+The project uses a Brazilian e-commerce transactions dataset containing information about customers, orders, order items, payments and delivery performance.
+The analysis covers orders placed between September 2016 and October 2018.
+The dataset is used to explore business performance, customer distribution, purchasing patterns and logistics operations.
 
 ## Business Objectives
 - Analyse order growth and monthly demand patterns.
@@ -89,4 +97,13 @@ The objective is to convert raw business data into meaningful insights and recom
 ## Conclusion
 This project demonstrates how SQL can be used to analyse e-commerce data, identify operational challenges, understand customer behaviour, and support data-driven business decisions.
 
+## Learning Outcomes
 
+Through this project, I strengthened my practical understanding of:
+
+- Writing SQL queries for business analysis.
+- Joining multiple relational database tables.
+- Using CTEs and subqueries to structure complex analysis.
+- Applying window functions for ranking and comparison.
+- Analysing sales, demand and logistics performance.
+- Converting query outputs into meaningful business insights and recommendations.
